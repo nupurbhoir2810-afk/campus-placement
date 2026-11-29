@@ -66,4 +66,4 @@ cd hireorbit/backend && python manage.py test
 ## 👩‍💻 Author
 
 **Nupur Bhoir**  
-GitHub: [@siddhiamare](https://github.com/siddhiamare)
+GitHub: https://github.com/nupurbhoir2810-afk
